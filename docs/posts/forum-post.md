@@ -22,7 +22,7 @@
 - Muschio e Muschio Pallido
 - Arboscelli e Foglie di Azalea
 
-### Come ordinare o collaborare
+### Come ordinare
 Manda un messaggio privato a **Stinker_Fish** o a **P1nguTM** sul forum o in-game (`/msg Stinker_Fish` / `/msg P1nguTM`).
 
 ---
