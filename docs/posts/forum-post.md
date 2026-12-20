@@ -1,4 +1,4 @@
-![Kharis Builds](assets/logos/kb-logo.png)
+![Kharis Builds](/assets/logos/kb-logo.png)
 
 # [Kharis Builds] Costruzioni, cantieri e forniture edili su Eldaria
 
