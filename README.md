@@ -7,10 +7,6 @@ Kharis Builds (KB) — Costruzioni, cantieri e forniture edili su Eldaria
     <td>Kharis Builds (KB)</td>
   </tr>
   <tr>
-    <td><strong>Logo</strong></td>
-    <td><a href="assets/logo.png">assets/logo.png</a></td>
-  </tr>
-  <tr>
     <td><strong>Slogan</strong></td>
     <td>Kharis Builds, costruire per Eldaria</td>
   </tr>
@@ -33,6 +29,10 @@ Kharis Builds (KB) — Costruzioni, cantieri e forniture edili su Eldaria
   <tr>
     <td><strong>Palette</strong></td>
     <td><code>#99CC99</code>, <code>#999999</code>, <code>#333333</code>, <code>#FFFFFF</code></td>
+  </tr>
+  <tr>
+    <td><strong>Logo</strong></td>
+    <td><a href="assets/logo.png">assets/logo.png</a></td>
   </tr>
 </table>
 
