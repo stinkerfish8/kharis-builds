@@ -1,5 +1,4 @@
-# kharis-builds
-Kharis Builds (KB) — Costruzioni, cantieri e forniture edili su Eldaria
+## Scheda aziendale
 
 <table>
   <tr>
@@ -25,6 +24,10 @@ Kharis Builds (KB) — Costruzioni, cantieri e forniture edili su Eldaria
   <tr>
     <td><strong>Punti vendita</strong></td>
     <td>Sa Fraigada (piazzetta del mercato); Albere (ghiacciovie del Nether)</td>
+  </tr>
+  <tr>
+    <td><strong>Conto in banca</strong></td>
+    <td>Gran Banco Orientale</td>
   </tr>
   <tr>
     <td><strong>Palette</strong></td>
