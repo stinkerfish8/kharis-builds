@@ -7,16 +7,16 @@ Kharis Builds (KB) — Costruzioni, cantieri e forniture edili su Eldaria
     <td>Kharis Builds (KB)</td>
   </tr>
   <tr>
+    <td><strong>Logo</strong></td>
+    <td><a href="assets/logo.png">assets/logo.png</a></td>
+  </tr>
+  <tr>
     <td><strong>Slogan</strong></td>
     <td>Kharis Builds, costruire per Eldaria</td>
   </tr>
   <tr>
     <td><strong>Fondatori</strong></td>
     <td>Stinker_Fish, P1nguTM</td>
-  </tr>
-  <tr>
-    <td><strong>Logo</strong></td>
-    <td><a href="assets/logo.png">assets/logo.png</a></td>
   </tr>
   <tr>
     <td><strong>Data di fondazione</strong></td>
