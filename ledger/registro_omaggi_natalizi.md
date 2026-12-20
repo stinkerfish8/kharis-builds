@@ -1,4 +1,4 @@
-# Registro Omaggi Natalizi — Kharis Builds
+# Registro Omaggi Natalizi
 
 > **Messaggio chat:** `[Kharis Builds] Abbiamo aperto il nostro punto vendita legnami a Sa Fraigada. Venite a trovarci per ricevere un omaggio gratuito! Buone feste :)`
 
