@@ -24,14 +24,7 @@
 > **Descrizione:** Collegamento su ghiaccio nel Nether tra la rete principale e Kharis Cross.<br>
 > **Schematica:** [kharis-caravan-ghiacciovie.litematic](./kharis-caravan-ghiacciovie.litematic)
 
-### Fasi dei lavori
-- [x] Realizzare il tunnel di collegamento
-- [x] Stendere le due linee ghiacciate
-- [x] Cordoli e muretti
-- [x] Spawnproofare
-
 ### Materiali stimati
-Lunghezza calcolata su asse X: `|692 - 7| + 1 = 686` blocchi (inclusi gli estremi).
 
 | Blocco (ID) | Quantità stimata |
 | :--- | :--- |
