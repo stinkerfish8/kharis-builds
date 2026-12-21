@@ -70,7 +70,7 @@ def build_pdf(json_path: Path, repo_root: Path, output_dir: Path) -> Path | None
     if status not in {"closed", "cancelled"}:
         return None
 
-    template_path = repo_root / "templates" / "receipt.html"
+    template_path = repo_root / "templates" / "kb-receipt.html"
     logo_path = repo_root / "assets" / "logos" / "kb-logo.png"
     html_template = template_path.read_text(encoding="utf-8")
 
