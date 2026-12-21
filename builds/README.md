@@ -31,13 +31,13 @@ Elenco delle opere e delle schematiche archiviate in questa cartella.
 ### Materiali stimati
 Lunghezza calcolata su asse X: `|692 - 7| + 1 = 686` blocchi (inclusi gli estremi).
 
-| Blocco (ID) | Linee | Quantità stimata |
-| :--- | :--- | :--- |
-| `minecraft:smooth_sandstone` | Doppia | 21 stack + 28 |
-| `minecraft:packed_ice` | Doppia | 21 stack + 28 |
-| `minecraft:bamboo_button` | Doppia | 21 stack + 28 |
-| `minecraft:sandstone_slab` | Singola | 10 stack + 46 |
-| `minecraft:stone_brick_slab` | Doppia | 21 stack + 28 |
-| `minecraft:stone` | Singola | 10 stack + 46 |
-| `minecraft:andesite` | Singola | 10 stack + 46 |
-| `minecraft:white_stained_glass_pane` | Doppia | 21 stack + 28 |
+| Blocco (ID) | Quantità stimata |
+| :--- | :--- |
+| `minecraft:smooth_sandstone` | 21 stack + 28 |
+| `minecraft:packed_ice` | 21 stack + 28 |
+| `minecraft:bamboo_button` | 21 stack + 28 |
+| `minecraft:sandstone_slab` | 10 stack + 46 |
+| `minecraft:stone_brick_slab` | 21 stack + 28 |
+| `minecraft:stone` | 10 stack + 46 |
+| `minecraft:andesite`| 10 stack + 46 |
+| `minecraft:white_stained_glass_pane` | 21 stack + 28 |
