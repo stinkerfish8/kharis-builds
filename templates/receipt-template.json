@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "filename_pattern": "YYYY-MM-DD_KB-XXXX.json",
+  "filename": "",
+  "id": "KB-0001",
+  "date": "YYYY-MM-DD",
+  "status": "draft",
+  "order_type": "materials | build | mixed",
+  "internal_job": false,
+  "client": {
+    "name": "",
+    "type": "player | city | group | internal"
+  },
+  "build": {
+    "project": "",
+    "schematic_ref": "",
+    "location": "",
+    "time_spent": {
+      "hours": 0,
+      "minutes": 0,
+      "total_hours": 0.0,
+      "hourly_rate": 0,
+      "labor_total": 0
+    }
+  },
+  "items": [
+    {
+      "kind": "materials | build_materials | build_labor",
+      "sku": "",
+      "description": "",
+      "qty": 0,
+      "batch_size": 1,
+      "unit_price": 0,
+      "line_total": 0,
+      "remainder_qty": 0,
+      "currency": "copper"
+    }
+  ],
+  "pricing": {
+    "materials_subtotal": 0,
+    "labor_subtotal": 0,
+    "discount": 0,
+    "total": 0,
+    "currency": "copper"
+  },
+  "notes": "",
+  "ai_instructions": {
+    "required_inputs": [
+      "id (es. KB-0001)",
+      "date (YYYY-MM-DD)",
+      "order_type (materials | build | mixed)",
+      "client.name e client.type",
+      "internal_job (true/false)",
+      "Per build: nome progetto, schematic_ref opzionale, location, tempo impiegato (ore/minuti) e tariffa oraria",
+      "Lista materiali con quantità e riferimento al listino"
+    ],
+    "rules": [
+      "Chiedere all'utente solo i dati mancanti prima di compilare il JSON.",
+      "Se internal_job è true, impostare pricing.total a 0 e spiegare la causale in notes.",
+      "Se il listino non è fornito, chiedere il prezzo unitario o del lotto per ogni materiale.",
+      "Generare sempre il campo filename seguendo il pattern YYYY-MM-DD_KB-XXXX.json."
+    ]
+  }
+}
