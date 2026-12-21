@@ -60,7 +60,7 @@ jobs:
             exit 0
           fi
 
-          python scripts/kharis_builds_receipt.py --ledger-dir "$LEDGER_DIR" --output-dir "$OUT_DIR" $CHANGED_FILES
+          python scripts/kb-receipt.py --ledger-dir "$LEDGER_DIR" --output-dir "$OUT_DIR" $CHANGED_FILES
 
       - name: Commit generated PDFs
         run: |
