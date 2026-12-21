@@ -21,3 +21,6 @@ Il sistema crea i PDF in automatico a partire dai file JSON delle ricevute usand
 2. Imposta `status` su `draft` per le bozze, oppure su `closed` / `cancelled` quando vuoi il PDF.
 3. Fai `push` su `main`: l'azione controlla il `git diff` e salva il PDF in `ledger/pdf/` se lo stato è ammesso.
 4. Se `internal_job` è `true`, il totale viene forzato a `0`.
+
+> **Nota su `internal_job`:** quando imposti `"internal_job": true` nel JSON, la ricevuta resta valida per tracciare materiali, tempi e manodopera a livello storico, ma il totale finale viene forzato a `0` (nessun addebito al cliente).
+
