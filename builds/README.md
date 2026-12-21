@@ -4,7 +4,7 @@ Elenco delle opere e delle schematiche archiviate in questa cartella.
 
 > **Legenda status:** `in progettazione` · `raccolta materiali` · `realizzazione` · `completata` · `annullata`
 
-## 1. Albero di Natale
+## 1. Albero di Natale ⏳ 
 
 > **Status:** completata<br>
 > **Data:** 20/12/2026<br>
@@ -12,9 +12,9 @@ Elenco delle opere e delle schematiche archiviate in questa cartella.
 > **Descrizione:** Albero natalizio realizzato per la piazzetta del mercato di Sa Fraigada e per il contest del server.<br>
 > **Schematica:** [sa-fraigada-albero-di-natale.litematic](./sa-fraigada-albero-di-natale.litematic)
 
-## 2. Ghiacciovia Kharis Caravan
+## 2. Ghiacciovia Kharis Caravan ✅ 
 
-> **Status:** realizzazione<br>
+> **Status:** `completata`<br>
 > **Data inizio:** 20/12/2026<br>
 > **Committente:** Kharis Caravan<br>
 > **Dimensione:** Nether — doppio senso a binario singolo (due corsie)<br>
