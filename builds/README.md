@@ -24,9 +24,9 @@ Elenco delle opere e delle schematiche archiviate in questa cartella.
 
 ### Fasi dei lavori
 - [x] Realizzare il tunnel di collegamento
-- [ ] Stendere le due linee ghiacciate
-- [ ] Cordoli e muretti
-- [ ] Spawnproofare
+- [x] Stendere le due linee ghiacciate
+- [x] Cordoli e muretti
+- [x] Spawnproofare
 
 ### Materiali stimati
 Lunghezza calcolata su asse X: `|692 - 7| + 1 = 686` blocchi (inclusi gli estremi).
