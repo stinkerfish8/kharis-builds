@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "filename_pattern": "YYYY-MM-DD_KB-XXXX.json",
+  "filename": "2026-12-21_KB-0001.json",
+  "id": "KB-0001",
+  "date": "2026-12-21",
+  "status": "closed",
+  "order_type": "build",
+  "internal_job": true,
+  "client": {
+    "name": "Kharis Caravan",
+    "type": "internal"
+  },
+  "build": {
+    "project": "ghiacciovia-kharis-caravan",
+    "schematic_ref": "kharis-caravan-ghiacciovie.litematic",
+    "location": "Nether: X: 7, Y: 100, Z: -823 (rete principale) -> X: 692, Y: 99, Z: -823 (stazione Kharis Cross)",
+    "time_spent": {
+      "hours": 0,
+      "minutes": 0,
+      "total_hours": 0.0,
+      "hourly_rate": 0,
+      "labor_total": 0
+    }
+  },
+  "items": [
+    {
+      "kind": "build_materials",
+      "sku": "smooth_sandstone",
+      "description": "Smooth Sandstone (21 stack + 28)",
+      "qty": 1372,
+      "batch_size": 64,
+      "unit_price": 0,
+      "line_total": 0,
+      "remainder_qty": 0,
+      "currency": "copper"
+    },
+    {
+      "kind": "build_materials",
+      "sku": "packed_ice",
+      "description": "Packed Ice (21 stack + 28)",
+      "qty": 1372,
+      "batch_size": 64,
+      "unit_price": 0,
+      "line_total": 0,
+      "remainder_qty": 0,
+      "currency": "copper"
+    },
+    {
+      "kind": "build_materials",
+      "sku": "bamboo_button",
+      "description": "Bamboo Button (21 stack + 28)",
+      "qty": 1372,
+      "batch_size": 64,
+      "unit_price": 0,
+      "line_total": 0,
+      "remainder_qty": 0,
+      "currency": "copper"
+    },
+    {
+      "kind": "build_materials",
+      "sku": "sandstone_slab",
+      "description": "Sandstone Slab (10 stack + 46)",
+      "qty": 686,
+      "batch_size": 64,
+      "unit_price": 0,
+      "line_total": 0,
+      "remainder_qty": 0,
+      "currency": "copper"
+    },
+    {
+      "kind": "build_materials",
+      "sku": "stone_brick_slab",
+      "description": "Stone Brick Slab (21 stack + 28)",
+      "qty": 1372,
+      "batch_size": 64,
+      "unit_price": 0,
+      "line_total": 0,
+      "remainder_qty": 0,
+      "currency": "copper"
+    },
+    {
+      "kind": "build_materials",
+      "sku": "stone",
+      "description": "Stone (10 stack + 46)",
+      "qty": 686,
+      "batch_size": 64,
+      "unit_price": 0,
+      "line_total": 0,
+      "remainder_qty": 0,
+      "currency": "copper"
+    },
+    {
+      "kind": "build_materials",
+      "sku": "andesite",
+      "description": "Andesite (10 stack + 46)",
+      "qty": 686,
+      "batch_size": 64,
+      "unit_price": 0,
+      "line_total": 0,
+      "remainder_qty": 0,
+      "currency": "copper"
+    },
+    {
+      "kind": "build_materials",
+      "sku": "white_stained_glass_pane",
+      "description": "White Stained Glass Pane (21 stack + 28)",
+      "qty": 1372,
+      "batch_size": 64,
+      "unit_price": 0,
+      "line_total": 0,
+      "remainder_qty": 0,
+      "currency": "copper"
+    }
+  ],
+  "pricing": {
+    "materials_subtotal": 0,
+    "labor_subtotal": 0,
+    "discount": 0,
+    "total": 0,
+    "currency": "copper"
+  },
+  "notes": "Commessa interna a costo 0 per Kharis Caravan verso la stazione Kharis Cross (inizio lavori 2026-12-20; completata in 2 giorni: giorno 1 tunnel, giorno 2 riempimento/allestimento; tempo preciso non registrato; lunghezza 686 blocchi su asse X)."
+}
