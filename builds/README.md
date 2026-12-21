@@ -46,7 +46,12 @@ Lunghezza calcolata su asse X: `|692 - 7| + 1 = 686` blocchi (inclusi gli estrem
 
 ## 3. Portale Kharis Caravan ⏳
 
-Portale di uscita dalla ghiacciovia
+> **Status:** `realizzazione`<br>
+> **Data inizio:** 21/12/2026<br>
+> **Committente:** Kharis Caravan<br>
+> **Dimensione:** Nether<br>
+> **Descrizione:** Portale di uscita dalla ghiacciovia.<br>
+> **Schematica:** [kharis-cross-portale.litematic](./kharis-cross-portale.litematic)
 
 | Materiale | ID | Qtà | Stack (64) |
 |---|---|---:|---:|
