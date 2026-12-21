@@ -60,7 +60,7 @@
     {
       "kind": "build_materials",
       "sku": "sandstone_slab",
-      "description": "Sandstone Slab (10 stack + 46)",
+      "description": "Sandstone Slab (10 stack)",
       "qty": 686,
       "batch_size": 64,
       "unit_price": 0,
