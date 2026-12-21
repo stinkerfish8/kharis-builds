@@ -8,7 +8,7 @@
 
 ## 1. Albero di Natale Sa Fraigada ⏳ 
 
-> **Status:** progettazione<br>
+> **Status:** `progettazione`<br>
 > **Data:** 20/12/2026<br>
 > **Committente:** Città di Sa Fraigada<br>
 > **Descrizione:** Albero natalizio realizzato per la piazzetta del mercato di Sa Fraigada e per il contest del server.<br>
