@@ -1,8 +1,12 @@
 # Costruzioni — Kharis Builds
 
-> **Legenda status:** `in progettazione` · `raccolta materiali` · `realizzazione` · `completata` · `annullata`
+## Indice
 
-## 1. Albero di Natale ⏳ 
+* [1. Albero di Natale Sa Fraigada](#1-albero-di-natale-sa-fraigada-)
+* [2. Ghiacciovia Kharis Caravan](#2-ghiacciovia-kharis-caravan-)
+* [3. Portale Kharis Caravan](#3-portale-kharis-caravan-)
+
+## 1. Albero di Natale Sa Fraigada ⏳ 
 
 > **Status:** completata<br>
 > **Data:** 20/12/2026<br>
