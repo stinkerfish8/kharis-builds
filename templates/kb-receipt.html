@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <title>Ricevuta {{id}}</title>
+  <link rel="stylesheet" href="receipt.css">
+</head>
+<body>
+  <header class="header">
+    <div class="title-block">
+      <h1>Kharis Builds — Ricevuta {{id}}</h1>
+      <div>Data: {{date}} &middot; Tipo: {{order_type}}</div>
+    </div>
+    <div class="header-right">
+      <img class="logo" src="{{logo_src}}" alt="Logo Kharis Builds">
+      <div class="badge {{status_class}}">{{status_label}}</div>
+    </div>
+  </header>
+
+  <table class="meta-grid">
+    <tr>
+      <td><strong>Cliente:</strong> {{client_name}} ({{client_type}})</td>
+      <td><strong>Commessa interna:</strong> {{internal_job_label}}</td>
+    </tr>
+    <tr>
+      <td><strong>Progetto:</strong> {{build_project}}</td>
+      <td><strong>Schematica:</strong> {{build_schematic_ref}}</td>
+    </tr>
+    <tr>
+      <td colspan="2">
+        <strong>Ubicazione:</strong> {{build_location}}
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2">
+        <strong>Tempo impiegato:</strong> {{time_spent_label}}
+      </td>
+    </tr>
+  </table>
+
+  <table class="items-table">
+    <thead>
+      <tr>
+        <th>Articolo</th>
+        <th>Tipo</th>
+        <th class="num">Qt&agrave;</th>
+        <th class="num">Lotto</th>
+        <th class="num">Prezzo unit.</th>
+        <th class="num">Resto</th>
+        <th class="num">Totale</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{items_rows}}
+    </tbody>
+  </table>
+
+  <table class="totals">
+    <tr>
+      <td>Subtotale materiali</td>
+      <td class="num">{{materials_subtotal}} {{currency}}</td>
+    </tr>
+    <tr>
+      <td>Subtotale manodopera</td>
+      <td class="num">{{labor_subtotal}} {{currency}}</td>
+    </tr>
+    <tr>
+      <td>Sconto</td>
+      <td class="num">-{{discount}} {{currency}}</td>
+    </tr>
+    <tr class="grand-total">
+      <td>Totale</td>
+      <td class="num">{{total}} {{currency}}</td>
+    </tr>
+  </table>
+
+  <section class="notes">
+    <strong>Note:</strong> {{notes}}
+  </section>
+</body>
+</html>
