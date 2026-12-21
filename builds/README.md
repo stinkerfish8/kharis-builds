@@ -40,7 +40,9 @@ Lunghezza calcolata su asse X: `|692 - 7| + 1 = 686` blocchi (inclusi gli estrem
 | `minecraft:andesite`| 10 stack + 46 |
 | `minecraft:white_stained_glass_pane` | 21 stack + 28 |
 
-## 3. Portale Kharis Cross ⏳
+## 3. Portale Kharis Caravan ⏳
+
+Portale di uscita dalla ghiacciovia
 
 | Materiale | ID | Qtà | Stack (64) |
 |---|---|---:|---:|
