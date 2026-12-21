@@ -1,0 +1,133 @@
+@page {
+  size: A4;
+  margin: 14mm 16mm;
+}
+
+body {
+  font-family: "DejaVu Sans", "Liberation Sans", Arial, sans-serif;
+  font-size: 9.2pt;
+  line-height: 1.38;
+  color: #333333;
+  background-color: #FFFFFF;
+  margin: 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1.5px solid #99CC99;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+
+.logo {
+  display: block;
+  max-width: 150px;
+  max-height: 64px;
+  width: auto;
+  height: auto;
+  margin-bottom: 6px;
+}
+
+.title-block h1 {
+  font-size: 16pt;
+  color: #333333;
+  margin: 0 0 4px 0;
+}
+
+.header-right {
+  text-align: right;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 8.5pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: 1px solid #333333;
+}
+
+.badge--closed {
+  background-color: #99CC99;
+  color: #333333;
+  border-color: #333333;
+}
+
+.badge--cancelled {
+  background-color: #333333;
+  color: #FFFFFF;
+  border-color: #333333;
+}
+
+.badge--draft {
+  background-color: #FFFFFF;
+  color: #999999;
+  border-color: #999999;
+}
+
+.meta-grid {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 14px;
+}
+
+.meta-grid td {
+  padding: 4px 6px;
+  vertical-align: top;
+  border-bottom: 1px solid #999999;
+}
+
+.items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 14px;
+}
+
+.items-table th,
+.items-table td {
+  border-bottom: 1px solid #999999;
+  padding: 6px 5px;
+  text-align: left;
+  font-size: 8.8pt;
+}
+
+.items-table th {
+  background-color: #99CC99;
+  color: #333333;
+  font-weight: bold;
+  border-bottom: 1.5px solid #333333;
+}
+
+.num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.totals {
+  width: 280px;
+  margin-left: auto;
+  border-collapse: collapse;
+  margin-bottom: 14px;
+}
+
+.totals td {
+  padding: 4px 6px;
+}
+
+.totals .grand-total td {
+  border-top: 1.5px solid #333333;
+  font-weight: bold;
+  color: #333333;
+  background-color: #99CC99;
+}
+
+.notes {
+  background-color: #FFFFFF;
+  border: 1px solid #999999;
+  border-left: 3px solid #99CC99;
+  padding: 8px 10px;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
