@@ -20,7 +20,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0
 
       - name: Install system dependencies for WeasyPrint
         run: |
@@ -51,8 +51,10 @@ jobs:
           OUT_DIR="ledger/pdf"
 
           CHANGED_FILES=""
-          if [ -n "$BEFORE" ] && ! echo "$BEFORE" | grep -Eq '^0+$'; then
+          if [ -n "$BEFORE" ] && ! echo "$BEFORE" | grep -Eq '^0+$' && git rev-parse --verify "$BEFORE^{commit}" >/dev/null 2>&1; then
             CHANGED_FILES=$(git diff --name-only --diff-filter=ACMR "$BEFORE" "$SHA" -- "$LEDGER_DIR" | grep -E '\.json$' || true)
+          else
+            CHANGED_FILES=$(git diff-tree --no-commit-id --name-only -r --diff-filter=ACMR "$SHA" -- "$LEDGER_DIR" | grep -E '\.json$' || true)
           fi
 
           if [ -z "$CHANGED_FILES" ]; then
