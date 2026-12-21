@@ -26,7 +26,7 @@
 
 ### Materiali stimati
 
-| Blocco (ID) | Quantità stimata |
+| Blocco (ID) | Quantità |
 | :--- | :--- |
 | `minecraft:smooth_sandstone` | 21 stack + 28 |
 | `minecraft:packed_ice` | 21 stack + 28 |
@@ -46,7 +46,7 @@
 > **Descrizione:** Portale di uscita dalla ghiacciovia.<br>
 > **Schematica:** [kharis-cross-portale.litematic](./kharis-cross-portale.litematic)
 
-| ID | Stack (64) |
+| ID | Stack |
 |---|---:|
 | `minecraft:sand` | 5 stack + 13 |
 | `minecraft:netherrack` | 4 stack + 57 |
