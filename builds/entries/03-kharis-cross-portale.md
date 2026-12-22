@@ -1,4 +1,4 @@
-# 3. Portale Kharis Caravan ⏳
+# 3. Portale Kharis Caravan
 
 > **Status:** `realizzazione`<br>
 > **Data inizio:** 21/12/2026<br>
