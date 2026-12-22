@@ -15,7 +15,7 @@
   </tr>
   <tr>
     <td><strong>Data di fondazione</strong></td>
-    <td><em>[Da compilare]</em></td>
+    <td><em>22-12-2026</em></td>
   </tr>
   <tr>
     <td><strong>Sede principale</strong></td>
@@ -38,5 +38,3 @@
     <td><a href="assets/logo.png">assets/logo.png</a></td>
   </tr>
 </table>
-
-> **Nota:** chiedere allo staff per il punto di Albere.
