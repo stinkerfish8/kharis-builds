@@ -35,10 +35,9 @@ def to_16_9_webp(png_path: Path) -> None:
 
 
 def main() -> None:
-    for png in Path("builds").rglob("preview/*.png"):
+    for png in Path("builds/preview").glob("*.png"):
         if png.is_file():
             to_16_9_webp(png)
-
 
 if __name__ == "__main__":
     main()
