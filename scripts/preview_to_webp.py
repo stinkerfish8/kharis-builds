@@ -1,19 +1,29 @@
+from datetime import datetime, timezone
 from pathlib import Path
 from PIL import Image, ImageOps
 
 TARGET_RATIO = 16 / 9
-MAX_WIDTH = 1920  # 1920x1080; puoi mettere 1280 per 1280x720
+MAX_WIDTH = 1280
+PREVIEW_DIR = Path("builds/preview")
 
 
-def to_16_9_webp(png_path: Path) -> None:
-    webp_path = png_path.with_suffix(".webp")
+def next_timestamp_webp_path(preview_dir: Path, prefix: str = "preview") -> Path:
+    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d-%H%M")
+    base = preview_dir / f"{stamp}-{prefix}.webp"
+    if not base.exists():
+        return base
+    n = 2
+    while (preview_dir / f"{stamp}-{prefix}-{n:02d}.webp").exists():
+        n += 1
+    return preview_dir / f"{stamp}-{prefix}-{n:02d}.webp"
 
+
+def to_16_9_webp(png_path: Path, webp_path: Path) -> None:
     with Image.open(png_path) as img:
-        img = img.convert("RGB")
+        img = ImageOps.exif_transpose(img).convert("RGB")
         w, h = img.size
         current_ratio = w / h
 
-        # Ritaglio centrato senza deformare
         if current_ratio > TARGET_RATIO:
             new_w = int(round(h * TARGET_RATIO))
             left = (w - new_w) // 2
@@ -23,21 +33,22 @@ def to_16_9_webp(png_path: Path) -> None:
             top = (h - new_h) // 2
             img = img.crop((0, top, w, top + new_h))
 
-        # Ridimensionamento solo se più largo del limite scelto
         if img.width > MAX_WIDTH:
             new_h = int(round(MAX_WIDTH / TARGET_RATIO))
             img = img.resize((MAX_WIDTH, new_h), Image.Resampling.LANCZOS)
 
-        img = ImageOps.exif_transpose(img)
         img.save(webp_path, format="WEBP", quality=82, method=6)
 
     png_path.unlink()
 
 
 def main() -> None:
-    for png in Path("builds/preview").glob("*.png"):
+    PREVIEW_DIR.mkdir(parents=True, exist_ok=True)
+    for png in sorted(PREVIEW_DIR.glob("*.png")):
         if png.is_file():
-            to_16_9_webp(png)
+            target = next_timestamp_webp_path(PREVIEW_DIR)
+            to_16_9_webp(png, target)
+
 
 if __name__ == "__main__":
     main()
