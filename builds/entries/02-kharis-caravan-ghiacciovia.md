@@ -1,4 +1,4 @@
-# 2. Ghiacciovia Kharis Caravan ✅
+# 2. Ghiacciovia Kharis Caravan
 
 > **Status:** `completata`<br>
 > **Data inizio:** 20/12/2026<br>
