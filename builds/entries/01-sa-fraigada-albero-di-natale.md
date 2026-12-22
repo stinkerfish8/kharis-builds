@@ -1,4 +1,4 @@
-# 1. Albero di Natale Sa Fraigada ❌
+# 1. Albero di Natale Sa Fraigada
 
 > **Status:** `annullata`<br>
 > **Data:** 20/12/2026<br>
