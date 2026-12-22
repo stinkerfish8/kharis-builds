@@ -1,21 +1,22 @@
-from datetime import datetime, timezone
+from datetime import datetime
 from pathlib import Path
 from PIL import Image, ImageOps
+from zoneinfo import ZoneInfo
 
 TARGET_RATIO = 16 / 9
 MAX_WIDTH = 1280
 PREVIEW_DIR = Path("builds/preview")
 
 
-def next_timestamp_webp_path(preview_dir: Path, prefix: str = "preview") -> Path:
-    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d-%H%M")
-    base = preview_dir / f"{stamp}-{prefix}.webp"
+def next_timestamp_webp_path(preview_dir: Path, prefix: str = "kb-preview") -> Path:
+    stamp = datetime.now(ZoneInfo("Europe/Rome")).strftime("%d-%m-%Y-%H%M")
+    base = preview_dir / f"{prefix}-{stamp}.webp"
     if not base.exists():
         return base
     n = 2
-    while (preview_dir / f"{stamp}-{prefix}-{n:02d}.webp").exists():
+    while (preview_dir / f"{prefix}-{stamp}-{n:02d}.webp").exists():
         n += 1
-    return preview_dir / f"{stamp}-{prefix}-{n:02d}.webp"
+    return preview_dir / f"{prefix}-{stamp}-{n:02d}.webp"
 
 
 def to_16_9_webp(png_path: Path, webp_path: Path) -> None:
