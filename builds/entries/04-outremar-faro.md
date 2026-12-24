@@ -3,7 +3,7 @@
 > **Status:** `realizzazione`<br>
 > **Data inizio:** 24/12/2026 — ore 09:18<br>
 > **Sessioni:** 24/12/2026 `09:18 – 10:18` (1h), `10:45 – 12:00` (1h 15m) — Totale: `2h 15m`<br>
-> **Committente:** Outremar<br>
+> **Committente:** Città di Outremar<br>
 > **Dimensione:** Overworld (`68, 72, 578`)<br>
 > **Descrizione:** Faro di Outremar con portale di accesso al Nether.<br>
 > **Schematica:** fornita dal cliente<br>
