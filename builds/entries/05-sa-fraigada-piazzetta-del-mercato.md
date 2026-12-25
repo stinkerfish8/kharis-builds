@@ -1,10 +1,10 @@
 # 5. Piazzetta del mercato
 
-> Status: `in corso`
-> Data inizio: 25/12/2026
-> Data fine: --/--/----
-> Committente: Città di Sa Fraigada
-> Dimensione: --
-> Descrizione: Progetto della Piazzetta del mercato per la città di Sa Fraigada.
-> Schematica: [`sa-fraigada-piazzetta-*.litematic`](../schematics/)
-> Fornitura: Solo progettazione (al momento non è prevista una lista materiali).
+> Status: `in corso`<br>
+> Data inizio: 25/12/2026<br>
+> Data fine: --/--/----<br>
+> Committente: Città di Sa Fraigada<br>
+> Dimensione: --<br>
+> Descrizione: Progetto della Piazzetta del mercato per la città di Sa Fraigada.<br>
+> Schematica: [`sa-fraigada-piazzetta-*.litematic`](../schematics/)<br>
+> Fornitura: Solo progettazione (al momento non è prevista una lista materiali).<br>
