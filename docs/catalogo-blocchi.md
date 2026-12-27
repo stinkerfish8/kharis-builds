@@ -22,11 +22,11 @@
 
 ## da aggiungere
 
-Tronchi di Abete (64x) — 12 rame
-Tronchi di Quercia (64x) — 16 rame
-Tronchi di Acacia (64x) — 16 rame
-Tronchi di Betulla (64x) — 16 rame
-Tronchi di Pioppo (32x) — 16 rame
+Tronchi di Abete (64x) — 12 rame<br>
+Tronchi di Quercia (64x) — 16 rame<br>
+Tronchi di Acacia (64x) — 16 rame<br>
+Tronchi di Betulla (64x) — 16 rame<br>
+Tronchi di Pioppo (32x) — 16 rame<br>
 
-Muschio pallido (64x) — 8 rame
-Muschio normale (64x) — 8 rame
+Muschio pallido (64x) — 8 rame<br>
+Muschio normale (64x) — 8 rame<br>
