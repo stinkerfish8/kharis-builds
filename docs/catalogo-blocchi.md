@@ -19,3 +19,14 @@
 | Cinabro | 32x | 12 MR | Mining |
 | Pietrisco | 64x | 8 MR | Mining |
 | Pietra | 64x | 8 MR | Mining |
+
+## da aggiungere
+
+Tronchi di Abete (64x) — 12 rame
+Tronchi di Quercia (64x) — 16 rame
+Tronchi di Acacia (64x) — 16 rame
+Tronchi di Betulla (64x) — 16 rame
+Tronchi di Pioppo (32x) — 16 rame
+
+Muschio pallido (64x) — 8 rame
+Muschio normale (64x) — 8 rame
