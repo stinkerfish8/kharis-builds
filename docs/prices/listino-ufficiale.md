@@ -1,4 +1,4 @@
-# Listino prezzi
+# Catalogo blocchi
 
 | Nome (IT) | ID Blocco | Lotto | Prezzo | Scorte
 | :--- | :--- | :--- | :--- | :--- |
@@ -19,6 +19,11 @@
 | Prismarino | `prismarine` | 8x | 8 MR |
 | Tufo | `tuff` | 16x | 8 MR |
 | Zolfo | `sulfur` | 32x | 12 MR |
+
+# Catalogo servizi
+
+- Costruzione su progetto e materiali forniti dal cliente: 1 MR al minuto
+- Progetto edificio consegnato tramite litematica: prezzo a partire da 2 MA variabili in base alla complessità
 
 ### Nota sulle voci della tabella
 - **Nome (IT):** nome italiano verificato su [Minecraft Wiki — Blocco](https://it.minecraft.wiki/w/Blocco).
