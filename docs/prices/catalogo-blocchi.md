@@ -1,21 +1,27 @@
-# Catalogo blocchi
+# Listino prezzi
 
-| ID Blocco | Lotto | Prezzo | Note farming |
+| Nome (IT) | ID Blocco | Lotto | Prezzo |
 | :--- | :--- | :--- | :--- |
-| Lanterna Marina | 8x | 8 MR | Tempio Marino |
-| Blocco di Purpura | 8x | 8 MR | End |
-| Blocco di quarzo | 8x | 10 MR | Nether |
-| Mattoni di fango | 8x | 6 MR | Dirt + Water |
-| Prismarino | 8x | 8 MR | Tempio Marino |
-| Mattoni | 8x | 8 MR | Clay |
-| Basalto liscio | 8x | 6 MR | Nether |
-| Pietra Liscia | 8x | 4 MR | Stone + Carbone |
-| Lana Qualsiasi colore | 32x | 6 MR | Farm di Pecore |
-| Tufo | 16x | 8 MR | Mining |
-| Diorite Andesite Granito | 16x | 12 MR | Mining |
-| Pietrisco di ardesia profonda | 16x | 8 MR | Mining |
-| Ardesia profonda | 16x | 8 MR | Mining |
-| Zolfo | 32x | 12 MR | Mining |
-| Cinabro | 32x | 12 MR | Mining |
-| Pietrisco | 64x | 8 MR | Mining |
-| Pietra | 64x | 8 MR | Mining |
+| Ardesia profonda | `deepslate` | 16x | 8 MR |
+| Basalto liscio | `smooth_basalt` | 8x | 6 MR |
+| Blocco di purpura | `purpur_block` | 8x | 8 MR |
+| Blocco di quarzo | `quartz_block` | 8x | 10 MR |
+| Cinabro | `cinnabar` | 32x | 12 MR |
+| Diorite Andesite Granito | `diorite` / `andesite` / `granite` | 16x | 12 MR |
+| Lana (qualsiasi colore) | `*_wool` | 32x | 6 MR |
+| Lanterna marina | `sea_lantern` | 8x | 8 MR |
+| Mattoni | `bricks` | 8x | 8 MR |
+| Mattoni di fango | `mud_bricks` | 8x | 6 MR |
+| Pietra | `stone` | 64x | 8 MR |
+| Pietra liscia | `smooth_stone` | 8x | 4 MR |
+| Pietrisco | `cobblestone` | 64x | 8 MR |
+| Pietrisco di ardesia profonda | `cobbled_deepslate` | 16x | 8 MR |
+| Prismarino | `prismarine` | 8x | 8 MR |
+| Tufo | `tuff` | 16x | 8 MR |
+| Zolfo | `sulfur` | 32x | 12 MR |
+
+### Nota sulle voci della tabella
+- **Nome (IT):** nome italiano verificato su [Minecraft Wiki — Blocco](https://it.minecraft.wiki/w/Blocco).
+- **ID Blocco:** identificatore tecnico verificabile con `F3 + H` in-game.
+- **Lotto:** quantità di blocchi per singola vendita (`64x` = 1 stack).
+- **Prezzo:** importo in **MR** (Monete di Rame).
