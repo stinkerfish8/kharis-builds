@@ -8,7 +8,11 @@
 > **Dimensione:** Overworld (`68, 72, 578`)<br>
 > **Descrizione:** Faro di Outremar con portale di accesso al Nether.<br>
 > **Schematica:** fornita dal cliente<br>
-> **Fornitura:** Progetto e materiali principali a carico del cliente; esecuzione in gioco su schematica. Extra forniti da Fish (vedi lista a parte per il listino).
+> **Fornitura:** Progetto e materiali principali a carico del cliente; esecuzione in gioco su schematica.
+>
+
+**Riferimenti:** [Catalogo servizi](../../docs/prices/catalogo-servizi.md) · [Catalogo blocchi](../../docs/prices/catalogo-blocchi.md)
+```
 
 ## Riepilogo costi
 
