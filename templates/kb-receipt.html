@@ -27,6 +27,10 @@
       <td><strong>Schematica:</strong> {{build_schematic_ref}}</td>
     </tr>
     <tr>
+      <td><strong>Tipo servizio:</strong> {{service_type}}</td>
+      <td><strong>Complessit&agrave;:</strong> {{complexity_label}}</td>
+    </tr>
+    <tr>
       <td colspan="2">
         <strong>Ubicazione:</strong> {{build_location}}
       </td>
@@ -65,12 +69,16 @@
       <td class="num">{{labor_subtotal}} {{currency}}</td>
     </tr>
     <tr>
+      <td>Complessit&agrave; ({{complexity_id}})</td>
+      <td class="num">{{complexity_fee}} {{currency}}</td>
+    </tr>
+    <tr>
       <td>Sconto</td>
       <td class="num">-{{discount}} {{currency}}</td>
     </tr>
     <tr class="grand-total">
       <td>Totale</td>
-      <td class="num">{{total}} {{currency}}</td>
+      <td class="num">{{total_breakdown_label}}</td>
     </tr>
   </table>
 
