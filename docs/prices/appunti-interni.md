@@ -1,4 +1,4 @@
-# Catalogo blocchi
+# Vecchio listino
 
 | Nome (IT) | ID Blocco | Lotto | Prezzo | Scorte
 | :--- | :--- | :--- | :--- | :--- |
