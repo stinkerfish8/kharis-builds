@@ -37,10 +37,10 @@
 | Pietrisco di ardesia profonda | `cobbled_deepslate` | 16x | 6 MR | ✅ |
 | Diorite Andesite Granito | `diorite` / `andesite` / `granite` | 16x | 6 MR | ✅ |
 | Tufo | `tuff` | 16x | 8 MR | |
-| Arenaria | `sandstone` |  |  | |
-| Arenaria liscia | `smooth_sandstone` |  |  | |
+| Arenaria | `sandstone` |  |  | ✅ 
+| Arenaria liscia | `smooth_sandstone` |  |  | ✅|
 | Arenaria cesellata | `chiseled_sandstone` |  |  | |
-| Arenaria rossa | `red_sandstone` |  |  | |
+| Arenaria rossa | `red_sandstone` |  |  |✅ |
 | Arenaria rossa liscia | `smooth_red_sandstone` |  |  | |
 | Calcite | `calcite` |  |  | |
 | Mattoni | `bricks` | 8x | 8 MR | |
@@ -88,8 +88,8 @@
 | Nome (IT) | ID Blocco | Lotto | Prezzo | Scorte |
 | :--- | :--- | :--- | :--- | :--- |
 | Lana (qualsiasi colore) | `*_wool` | 32x | 6 MR | ✅ |
-| Polvere di calcestruzzo | `*_concrete_powder` | 16x | 8 MR | |
-| Calcestruzzo | `*_concrete` | 16x | 10 MR | |
+| Polvere di calcestruzzo | `*_concrete_powder` | 16x | 8 MR |✅ |
+| Calcestruzzo | `*_concrete` | 16x | 10 MR |✅ |
 | Vetro (qualsiasi colore) | `*_stained_glass` | 32x | 6 MR | |
 | Terracotta | `terracotta` |  |  | |
 | Tappeto (qualsiasi colore) | `*_carpet` |  |  | ✅ |
@@ -101,9 +101,9 @@
 | :--- | :--- | :--- | :--- | :--- |
 | Cinabro | `cinnabar` | 32x | 12 MR | |
 | Barile | `barrel` | 8x | 3 MR | |
-| Blocco di favi | `honeycomb_block` |  |  | |
+| Blocco di favi | `honeycomb_block` |  |  |✅ |
 | Blocco d'ossa | `bone_block` |  |  | |
-| Zucca intagliata | `carved_pumpkin` |  |  | |
+| Zucca intagliata | `carved_pumpkin` |  |  | ✅|
 | Balla di fieno | `hay_block` |  |  | |
 | Blocco di neve | `snow_block` |  |  | |
 | Blocco di alghe essiccate | `dried_kelp_block` |  |  | ✅ |
@@ -112,7 +112,7 @@
 
 | Nome (IT) | ID Blocco | Lotto | Prezzo | Scorte |
 | :--- | :--- | :--- | :--- | :--- |
-| Lanterna | `lantern` |  |  | |
+| Lanterna | `lantern` |  |  | ✅|
 | Lanterna delle anime | `soul_lantern` |  |  | |
 | Luminite | `glowstone` |  |  | |
 | Torcia | `torch` |  |  | ✅ |
