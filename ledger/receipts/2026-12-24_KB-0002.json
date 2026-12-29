@@ -8,6 +8,7 @@
   "order_type": "build",
   "service_type": "A",
   "complexity": "medium",
+  "complexity_id": "L2",
   "internal_job": false,
   "client": {
     "name": "Città di Outremar",
