@@ -12,7 +12,6 @@
 >
 
 **Riferimenti:** [Catalogo servizi](../../docs/prices/catalogo-servizi.md) · [Catalogo blocchi](../../docs/prices/catalogo-blocchi.md)
-```
 
 ## Riepilogo costi
 
