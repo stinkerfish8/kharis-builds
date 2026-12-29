@@ -30,10 +30,10 @@
 | Tronco di mangrovia | `mangrove_log` |  |  | |
 | Tronco di ciliegio | `cherry_log` |  |  | |
 | Tronco di giungla | `jungle_log` |  |  | |
-| Barile | '' | 8x | 3 MR |
-| Polvere di calcestruzzo | '' | 16x | 8 MR |
-| Calcestruzzo | '' | 16x | 10 MR |
-| Vetro (Qualsiasi Colore) | '' | 32x | 6 MR |
+| Barile | `barrel` | 8x | 3 MR |
+| Polvere di calcestruzzo | `*_concrete_powder` | 16x | 8 MR |
+| Calcestruzzo | `*_concrete` | 16x | 10 MR |
+| Vetro (Qualsiasi Colore) | `*_stained_glass` | 32x | 6 MR |
 | Arenaria | `sandstone` |  |  | |
 | Arenaria liscia | `smooth_sandstone` |  |  | |
 | Arenaria cesellata | `chiseled_sandstone` |  |  | |
