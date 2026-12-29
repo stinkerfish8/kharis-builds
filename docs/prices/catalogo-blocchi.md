@@ -129,10 +129,6 @@
 | Catena | `chain` |  |  | ✅ |
 | Sbarre di ferro | `iron_bars` |  |  | ✅ |
 | Campana | `bell` |  |  | |
-# Catalogo servizi
-
-- Costruzione su progetto e materiali forniti dal cliente: 1 MR al minuto
-- Progetto consegnato tramite litematica: a partire da 2 MA varia in base alla complessità
 
 ### Nota sulle voci della tabella
 - **Nome (IT):** nome italiano verificato su [Minecraft Wiki — Blocco](https://it.minecraft.wiki/w/Blocco).
