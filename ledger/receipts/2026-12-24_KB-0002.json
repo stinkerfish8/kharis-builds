@@ -65,5 +65,6 @@
     "services_catalog": "docs/prices/catalogo-servizi.md",
     "blocks_catalog": "docs/prices/catalogo-blocchi.md"
   },
-  "notes": "Progetto e materiali forniti dal cliente."
+  "notes": "Realizzazione su progetto e materiali forniti dal cliente.",
+  "manual_rebuild": 2
 }
