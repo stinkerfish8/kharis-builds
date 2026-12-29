@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "filename_pattern": "YYYY-MM-DD_KB-XXXX.json",
+  "filename": "2026-12-24_KB-0002.json",
+  "id": "KB-0002",
+  "date": "2026-12-24",
+  "status": "closed",
+  "order_type": "build",
+  "service_type": "A",
+  "complexity": "medium",
+  "internal_job": false,
+  "client": {
+    "name": "Città di Outremar",
+    "type": "external"
+  },
+  "build": {
+    "project": "faro-di-outremar",
+    "schematic_ref": "client_provided",
+    "location": "Overworld: X: 68, Y: 72, Z: 578",
+    "sessions": [
+      {
+        "date": "2026-12-24",
+        "window": "09:18 – 10:18",
+        "minutes": 60
+      },
+      {
+        "date": "2026-12-24",
+        "window": "10:45 – 12:00",
+        "minutes": 75
+      },
+      {
+        "date": "2026-12-24",
+        "window": "14:00 – 15:30",
+        "minutes": 90
+      }
+    ],
+    "time_spent": {
+      "hours": 3,
+      "minutes": 45,
+      "total_minutes": 225,
+      "total_hours": 3.75,
+      "rate_per_minute": 1,
+      "labor_total": 225,
+      "currency": "copper"
+    }
+  },
+  "items": [],
+  "pricing": {
+    "materials_subtotal": 0,
+    "labor_subtotal": 225,
+    "complexity_fee_ma": 2,
+    "complexity_fee_copper": 256,
+    "discount": 0,
+    "total": 481,
+    "total_breakdown": {
+      "silver_ma": 3,
+      "copper_mr": 97
+    },
+    "conversion_rate_mr_per_ma": 128,
+    "currency": "copper"
+  },
+  "references": {
+    "entry": "builds/entries/04-outremar-faro.md",
+    "services_catalog": "docs/prices/catalogo-servizi.md",
+    "blocks_catalog": "docs/prices/catalogo-blocchi.md"
+  },
+  "notes": "Realizzazione su progetto e materiali forniti dal cliente."
+}
