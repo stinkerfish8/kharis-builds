@@ -106,7 +106,8 @@ body {
 }
 
 .totals {
-  width: 280px;
+  min-width: 280px;
+  width: auto;
   margin-left: auto;
   border-collapse: collapse;
   margin-bottom: 14px;
