@@ -23,7 +23,16 @@ def load_json(path: Path) -> dict[str, Any]:
         return json.load(fh)
 
 
-def render_rows(items: list[dict[str, Any]], currency: str) -> str:
+def format_currency_label(currency: str) -> str:
+    curr = currency.strip().lower()
+    if curr in {"copper", "copper_mr", "mr"}:
+        return "MR"
+    if curr in {"silver", "silver_ma", "ma"}:
+        return "MA"
+    return currency
+
+
+def render_rows(items: list[dict[str, Any]], currency_label: str) -> str:
     if not items:
         return '<tr><td colspan="7">Nessuna voce registrata.</td></tr>'
 
@@ -36,7 +45,7 @@ def render_rows(items: list[dict[str, Any]], currency: str) -> str:
         unit_price = item.get("unit_price", 0)
         remainder_qty = int(item.get("remainder_qty", 0) or 0)
         line_total = item.get("line_total", 0)
-        item_curr = html.escape(str(item.get("currency") or currency))
+        item_curr = html.escape(format_currency_label(str(item.get("currency") or currency_label)))
 
         rows.append(
             "<tr>"
@@ -52,7 +61,7 @@ def render_rows(items: list[dict[str, Any]], currency: str) -> str:
     return "\n".join(rows)
 
 
-def format_time_spent(build: dict[str, Any]) -> str:
+def format_time_spent(build: dict[str, Any], currency_label: str) -> str:
     ts = build.get("time_spent") or {}
     hours = int(ts.get("hours", 0) or 0)
     minutes = int(ts.get("minutes", 0) or 0)
@@ -62,40 +71,35 @@ def format_time_spent(build: dict[str, Any]) -> str:
         return "Non registrato"
 
     if "rate_per_minute" in ts and ts.get("rate_per_minute") is not None:
-        rate_label = f"{ts.get('rate_per_minute')}/min"
+        rate_label = f"{ts.get('rate_per_minute')} {currency_label}/min"
     else:
-        rate_label = f"{ts.get('hourly_rate', 0)}/h"
+        rate_label = f"{ts.get('hourly_rate', 0)} {currency_label}/h"
 
-    return f"{hours}h {minutes}m (tot. {total_hours}h, tariffa {rate_label}, manodopera {labor_total})"
+    return f"{hours}h {minutes}m (tot. {total_hours}h, tariffa {rate_label}, manodopera {labor_total} {currency_label})"
 
 
-def format_complexity_label(data: dict[str, Any], pricing: dict[str, Any]) -> str:
+def format_complexity_label(data: dict[str, Any], pricing: dict[str, Any], currency_label: str) -> str:
     comp_id = str(data.get("complexity_id") or "").strip()
     comp = str(data.get("complexity") or "").strip()
     fee_ma = pricing.get("complexity_fee_ma")
     fee_copper = pricing.get("complexity_fee_copper", 0)
 
-    parts: list[str] = []
-    if comp_id and comp:
-        parts.append(f"{comp_id} ({comp})")
-    elif comp_id or comp:
-        parts.append(comp_id or comp)
-
+    head = f"{comp_id} ({comp})" if comp_id and comp else (comp_id or comp)
     if fee_ma is not None:
-        parts.append(f"{fee_ma} MA / {fee_copper}")
+        fee = f"{fee_ma} MA ({fee_copper} {currency_label})"
     else:
-        parts.append(f"{fee_copper}")
+        fee = f"{fee_copper} {currency_label}"
 
-    return " — ".join(parts) if parts else "0"
+    return f"{head} — {fee}" if head else fee
 
 
-def format_total_breakdown(pricing: dict[str, Any], total: Any, currency: str) -> str:
+def format_total_breakdown(pricing: dict[str, Any], total: Any, currency_label: str) -> str:
     breakdown = pricing.get("total_breakdown") or {}
     ma = breakdown.get("silver_ma")
     mr = breakdown.get("copper_mr")
     if ma is not None and mr is not None:
-        return f"{total} {currency} ({ma} MA + {mr} MR)"
-    return f"{total} {currency}"
+        return f"{total} {currency_label} ({ma} MA + {mr} MR)"
+    return f"{total} {currency_label}"
 
 
 def build_pdf(json_path: Path, repo_root: Path, output_dir: Path) -> Path | None:
@@ -113,7 +117,9 @@ def build_pdf(json_path: Path, repo_root: Path, output_dir: Path) -> Path | None
     pricing = data.get("pricing") or {}
     internal_job = bool(data.get("internal_job", False))
 
-    currency = str(pricing.get("currency") or data.get("currency") or "copper")
+    raw_currency = str(pricing.get("currency") or data.get("currency") or "copper")
+    currency_label = format_currency_label(raw_currency)
+
     total = 0 if internal_job else pricing.get("total", 0)
     materials_subtotal = pricing.get("materials_subtotal", 0)
     labor_subtotal = pricing.get("labor_subtotal", 0)
@@ -138,19 +144,19 @@ def build_pdf(json_path: Path, repo_root: Path, output_dir: Path) -> Path | None
         "{{internal_job_label}}": "Sì (costo 0)" if internal_job else "No",
         "{{service_type}}": html.escape(str(data.get("service_type") or "-")),
         "{{complexity_id}}": html.escape(str(data.get("complexity_id") or "-")),
-        "{{complexity_label}}": html.escape(format_complexity_label(data, pricing)),
+        "{{complexity_label}}": html.escape(format_complexity_label(data, pricing, currency_label)),
         "{{complexity_fee}}": html.escape(str(complexity_fee)),
         "{{build_project}}": html.escape(str(build.get("project") or "-")),
         "{{build_schematic_ref}}": html.escape(str(build.get("schematic_ref") or "-")),
         "{{build_location}}": html.escape(str(build.get("location") or "-")),
-        "{{time_spent_label}}": html.escape(format_time_spent(build)),
-        "{{items_rows}}": render_rows(data.get("items") or [], currency),
+        "{{time_spent_label}}": html.escape(format_time_spent(build, currency_label)),
+        "{{items_rows}}": render_rows(data.get("items") or [], currency_label),
         "{{materials_subtotal}}": html.escape(str(materials_subtotal)),
         "{{labor_subtotal}}": html.escape(str(labor_subtotal)),
         "{{discount}}": html.escape(str(discount)),
         "{{total}}": html.escape(str(total)),
-        "{{total_breakdown_label}}": html.escape(format_total_breakdown(pricing, total, currency)),
-        "{{currency}}": html.escape(currency),
+        "{{total_breakdown_label}}": html.escape(format_total_breakdown(pricing, total, currency_label)),
+        "{{currency}}": html.escape(currency_label),
         "{{notes}}": html.escape(str(data.get("notes", ""))),
     }
 
