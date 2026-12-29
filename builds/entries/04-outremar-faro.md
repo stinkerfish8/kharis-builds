@@ -10,12 +10,15 @@
 > **Schematica:** fornita dal cliente<br>
 > **Fornitura:** Progetto e materiali principali a carico del cliente; esecuzione in gioco su schematica. Extra forniti da Fish (vedi lista a parte per il listino).
 
-## Materiali forniti
+## Riepilogo costi
 
-- `minecraft:pale_moss_block` — 1 shulker box (27 stack) *(in schematica: 3 stack + 2)*
-- `minecraft:moss_block` — 1 shulker box (27 stack) *(in schematica: 25 stack + 19)*
-- `minecraft:nether_sprouts` — 1 stack *(in schematica: 6)*
-- `minecraft:honeycomb` — 1 stack
+> Tipo di lavoro: A<br>
+> Complessità: media<br>
+> Tempo impiegato: 225 minuti (`3h 45m`)<br>
+> Costo manodopera: 225 MR = 1 MA + 97 MR<br>
+> Costo complessità: 2 MA<br>
+> Materiali extra: /<br>
+> **Totale** = 3 MA e 97 MR (481 MR)<br>
 
 ## Materiali totali
 
