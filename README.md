@@ -23,7 +23,7 @@
   </tr>
   <tr>
     <td><strong>Punti vendita</strong></td>
-    <td>Sa Fraigada (piazzetta del mercato); Albere (ghiacciovie del Nether)</td>
+    <td>Sa Fraigada (piazzetta del mercato); <del>Albere (ghiacciovie del Nether)</del></td>
   </tr>
   <tr>
     <td><strong>Conto in banca</strong></td>
